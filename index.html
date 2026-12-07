@@ -283,7 +283,7 @@
   <footer>
     NEXUS ARCHIVE v3.1 // <span>DoubleA · AntManThePro</span> × GROK // VAULT + LINKS GATED // <span id="ghostLinks" style="cursor:pointer;opacity:.35">∴</span> // <span id="yr"></span>
   </footer>
-  <div id="antNote" hidden style="text-align:center;font-size:.62rem;opacity:.55;margin-top:.4rem;font-family:'Share Tech Mono',monospace">🐜 DoubleA was here &mdash; typed his own name into his own vault and it worked. <span style="opacity:.8">Small print: the vault floats in space, the ant files the paperwork. 41 artifacts, zero shortcuts. Not perfect, just real.</span></div>
+  <div id="antNote" hidden style="text-align:center;font-size:.62rem;opacity:.55;margin-top:.4rem;font-family:'Share Tech Mono',monospace">🐜 DoubleA was here &mdash; typed his own name into his own vault and it worked. <span style="opacity:.8">Small print: the vault floats in space, the ant files the paperwork. 42 artifacts, zero shortcuts. Not perfect, just real.</span></div>
 </div>
 
 <div id="overlay"><div class="modal pink" id="overlayBox"></div></div>
@@ -314,6 +314,7 @@ const LIVE = {
   godmode:     { url:'https://antmanthepro.github.io/godmode', note:'PUBLIC · GitHub Pages' },
   'kec-shield':{ url:'https://github.com/AntManThePro/kecshield', note:'BUILDING · repo link' },
   tts:         { url:'', note:'DEPLOYED Netlify crew channel — operator hands URL, not the archive' },
+  'handoff-kit':{ url:'https://github.com/AntManThePro/nexus-playground/tree/main/tools/handoff-kit', note:'PUBLIC · canonical source' },
   'archive-v3':{ url:'./index.html', note:'THIS FILE · local / Pages drop-in' },
   proto:       { url:'#unlock=protocol', note:'DEEP LINK · vault gate' },
   manual:      { url:'#unlock=protocol', note:'DEEP LINK · vault manual' }
@@ -477,6 +478,11 @@ const ARTIFACTS = [
     tags:['js','canvas'], impact:96, lines:'~2,400', tech:'Vanilla HTML/JS/CSS, Canvas forces, session gate', status:'LIVE (YOU ARE HERE)',
     why:'The portfolio that manages the portfolio — without leaking the vault.',
     detail:'v2 showed PROTOCOL in ALL and stole the GodMode search. v3 seals classified records until a real callsign, then opens a terminal + vault view.' },
+  { id:'handoff-kit', rank:32, title:'NEXUS Handoff Kit', category:'AI TOOL', icon:'📨', color:'#60efff', bg:['#001018','#001828'],
+    desc:'Offline repository handoffs, privacy checks, and race-safe plain-JSON bridge preparation. Zero runtime dependencies and no automatic posting.',
+    tags:['python','ai'], impact:82, lines:'~816', tech:'Python 3 standard library, Git, unittest', status:'SHIPPED',
+    why:'Makes clear handoffs and privacy gates repeatable without sending work to an outside checker.',
+    detail:'Requires changed/tested/open/next sections, scans encoded text and commit messages, validates bridge and doorbell pairs, and rejects stale baselines before a human publishes.' },
 
   /* CLASSIFIED — never rendered until STATE.unlocked */
   { id:'proto', rank:101, classified:true, title:'ANTMAN PROTOCOL', category:'PROTOCOL', icon:'🔐', color:'#ff0080', bg:['#0a0015','#1a0025'],
