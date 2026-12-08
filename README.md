@@ -1,6 +1,6 @@
 # NEXUS ARCHIVE v3.1
 
-**AntManThePro × GROK** — living portfolio vault. 41 artifacts, floating in space — a grid, a constellation map, and a sealed vault for the classified ones.
+**AntManThePro × GROK** — living portfolio vault. 42 artifacts, floating in space — a grid, a constellation map, and a sealed vault for the classified ones.
 
 Live: https://nexus-archive-v3.netlify.app/
 
